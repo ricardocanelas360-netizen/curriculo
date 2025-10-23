@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seu Nome — Currículo Online</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <img src="images/foto.jpg" alt="Foto de Seu Nome" class="foto" />
+      <div class="intro">
+        <h1>Seu Nome Completo</h1>
+        <p class="tagline">Estudante de Sistemas de Informação — interessado em desenvolvimento web e segurança da informação.</p>
+        <p class="contatos">
+          <a href="mailto:seuemail@gmail.com">seuemail@gmail.com</a> ·
+          <a href="https://github.com/seunome" target="_blank" rel="noopener">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/seunome" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+      <p>Sou estudante de Sistemas de Informação. Tenho interesse por tecnologia, programação e segurança da informação. Gosto de aprender novas ferramentas e desenvolver projetos práticos.</p>
+    </section>
+
+    <section id="formacao">
+      <h2>Formação</h2>
+      <ul>
+        <li><strong>Sistemas de Informação</strong> — Universidade X (2022 — atual)</li>
+      </ul>
+    </section>
+
+    <section id="experiencia">
+      <h2>Experiência / Projetos</h2>
+      <article class="item">
+        <h3>Projeto de Site Pessoal</h3>
+        <p>Desenvolvimento deste currículo online utilizando HTML e CSS para apresentação pessoal e prática acadêmica.</p>
+      </article>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Comunicação</li>
+        <li>Trabalho em equipe</li>
+      </ul>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Envie um e-mail para: <a href="mailto:seuemail@gmail.com">seuemail@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© Seu Nome — <a href="https://github.com/seunome" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>
